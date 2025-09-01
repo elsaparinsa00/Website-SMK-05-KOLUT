@@ -24,9 +24,7 @@ body {
     margin: 20px 0;
     color: #555;
 }
-.btn-dark {
-    margin-left: 10px;
-}
+
 .hero-image {
     max-width: 100%;
     height: auto;
@@ -34,4 +32,16 @@ body {
 .material-icon {
     vertical-align: middle;
     font-size: 18px;
+}
+
+#tentang {
+    background: linear-gradient(to bottom right, #fff 0%, #e5a000 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.custom-quote {
+    border-left: 6px solid #fbbf24; /* Kuning */
+    padding-left: 15px;
+    margin-bottom: 20px;
 }
